@@ -1,0 +1,28 @@
+{
+  "name": "physiosite",
+  "version": "1.0.0",
+  "description": "Cloud Physio website with React frontend and Express backend",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server.js",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server.js",
+    "db:migrate": "node db/migrate.js",
+    "db:seed": "node db/seed.js",
+    "db:setup": "node db/migrate.js && node db/seed.js",
+    "security:check": "node scripts/check-secrets.js",
+    "security:hooks": "bash scripts/install-git-hooks.sh"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.3.0",
+    "pg": "^8.22.0",
+    "stripe": "^22.3.2"
+  }
+}

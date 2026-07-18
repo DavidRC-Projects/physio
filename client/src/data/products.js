@@ -1,0 +1,178 @@
+export const products = [
+  {
+    id: "laptop-stand",
+    name: "Adjustable Laptop Stand",
+    category: "Ergonomics",
+    price: "£34.00",
+    description:
+      "Raise your screen toward eye level to ease neck strain during long desk days.",
+    imageSrc: "/images/shop/laptop-stand.jpg",
+    imageAlt: "Laptop on a raised stand at a home desk",
+    badge: "Popular",
+  },
+  {
+    id: "standing-desk-converter",
+    name: "Sit-Stand Desk Converter",
+    category: "Ergonomics",
+    price: "£129.00",
+    description:
+      "Switch between sitting and standing through the workday without replacing your whole desk.",
+    imageSrc: "/images/shop/standing-desk.jpg",
+    imageAlt: "Standing desk workspace setup",
+    badge: "Ergonomics",
+  },
+  {
+    id: "lumbar-cushion",
+    name: "Lumbar Support Cushion",
+    category: "Ergonomics",
+    price: "£28.00",
+    description:
+      "Simple lower-back support for office chairs and home-working setups.",
+    imageSrc: "/images/shop/lumbar-cushion.jpg",
+    imageAlt: "Comfortable seating support for desk work",
+    badge: "Desk essential",
+  },
+  {
+    id: "wrist-rest",
+    name: "Keyboard Wrist Rest",
+    category: "Ergonomics",
+    price: "£18.00",
+    description:
+      "Soft support for long typing sessions to reduce forearm and wrist load.",
+    imageSrc: "/images/shop/keyboard-wrist.jpg",
+    imageAlt: "Keyboard and desk setup for comfortable typing",
+    badge: "New",
+  },
+  {
+    id: "resistance-bands",
+    name: "Resistance Band Set",
+    category: "Movement",
+    price: "£19.00",
+    description:
+      "Light bands for short strength and mobility breaks between meetings.",
+    imageSrc: "/images/shop/resistance-bands.jpg",
+    imageAlt: "Person training with resistance bands",
+    badge: "Movement",
+  },
+  {
+    id: "yoga-mat",
+    name: "Non-Slip Yoga Mat",
+    category: "Movement",
+    price: "£32.00",
+    description:
+      "A soft surface for lunchtime mobility, stretch routines, or evening wind-down.",
+    imageSrc: "/images/shop/yoga-mat.jpg",
+    imageAlt: "Rolled yoga mat ready for a stretch session",
+    badge: "Movement",
+  },
+  {
+    id: "walking-shoes",
+    name: "Everyday Walking Shoes",
+    category: "Movement",
+    price: "£68.00",
+    description:
+      "Comfortable shoes to support lunch walks, dog walks, and active recovery days.",
+    imageSrc: "/images/shop/walking-shoes.jpg",
+    imageAlt: "Pair of walking trainers",
+    badge: "Active",
+  },
+  {
+    id: "foam-roller",
+    name: "Soft Foam Roller",
+    category: "Recovery",
+    price: "£22.00",
+    description:
+      "A gentle option for after-work mobility and tight upper-back release.",
+    imageSrc: "/images/shop/foam-roller.jpg",
+    imageAlt: "Foam roller used for mobility work",
+    badge: "Recovery",
+  },
+  {
+    id: "massage-ball",
+    name: "Massage Ball Duo",
+    category: "Recovery",
+    price: "£14.00",
+    description:
+      "Target tight spots in the feet, glutes, and upper back after desk days.",
+    imageSrc: "/images/shop/massage-ball.jpg",
+    imageAlt: "Massage tools for muscle release",
+    badge: "Recovery",
+  },
+  {
+    id: "eye-mask",
+    name: "Weighted Eye Mask",
+    category: "Recovery",
+    price: "£16.00",
+    description:
+      "For evening wind-down when screen fatigue and mental load hang around.",
+    imageSrc: "/images/shop/eye-mask.jpg",
+    imageAlt: "Person resting with eyes closed for recovery",
+    badge: "Wind-down",
+  },
+  {
+    id: "herbal-tea",
+    name: "Evening Calm Tea Set",
+    category: "Recovery",
+    price: "£15.00",
+    description:
+      "A simple caffeine-free ritual to mark the end of the workday.",
+    imageSrc: "/images/shop/tea-set.jpg",
+    imageAlt: "Cup of herbal tea for evening calm",
+    badge: "Ritual",
+  },
+  {
+    id: "water-bottle",
+    name: "Insulated Water Bottle",
+    category: "Habits",
+    price: "£24.00",
+    description:
+      "Stay hydrated through long meetings — a small habit that supports energy and focus.",
+    imageSrc: "/images/shop/water-bottle.jpg",
+    imageAlt: "Reusable insulated water bottle",
+    badge: "Daily habit",
+  },
+  {
+    id: "desk-plant",
+    name: "Desk Plant Starter Kit",
+    category: "Habits",
+    price: "£21.00",
+    description:
+      "A low-maintenance plant to soften screen-heavy spaces and invite micro-breaks.",
+    imageSrc: "/images/shop/plant-desk.jpg",
+    imageAlt: "Small plant on a desk",
+    badge: "Workspace",
+  },
+  {
+    id: "blue-light-glasses",
+    name: "Screen Comfort Glasses",
+    category: "Habits",
+    price: "£29.00",
+    description:
+      "Lightweight glasses for long screen days — comfort first, style second.",
+    imageSrc: "/images/shop/blue-light.jpg",
+    imageAlt: "Glasses for screen work comfort",
+    badge: "Screen day",
+  },
+  {
+    id: "stress-journal",
+    name: "Workday Reset Journal",
+    category: "Digital",
+    price: "£11.00",
+    description:
+      "A simple notebook format for stress check-ins, boundaries, and weekly movement goals.",
+    imageSrc: "/images/shop/journal.jpg",
+    imageAlt: "Open journal for daily reflection",
+    badge: "Coaching tool",
+  },
+  {
+    id: "desk-reset-guide",
+    name: "Desk & Stress Reset Guide (PDF)",
+    category: "Digital",
+    price: "£12.00",
+    description:
+      "A short downloadable guide covering setup checks, micro-breaks, and stress resets.",
+    imageSrc: "/images/shop/desk-guide.jpg",
+    imageAlt: "Notebook and desk setup for a wellbeing guide",
+    badge: "Digital",
+  },
+];
